@@ -1,5 +1,7 @@
 # Reproducibility archive: the sharp two-sample DKW inequality for unequal sample sizes
 
+**[Read the 19-page concise proof (PDF)](proof_concise.pdf)**
+
 This repository accompanies the manuscript
 
 > W. Meng, *A computer-assisted proof of the sharp two-sample Dvoretzky–Kiefer–Wolfowitz inequality for unequal sample sizes* (2026).
@@ -12,7 +14,7 @@ The manuscript proves the Wei–Dudley conjecture for unequal sizes: if `1 <= m 
 | Path | Content |
 |---|---|
 | `archive/Wei_Dudley_unequal_DKWM_master_review_20261209.zip` | The complete assembly archive, unchanged. It contains every component package (`originals/`), four alternative or audit packages (`alternates/`), the assembly note `master.tex`/`master.pdf`, `CHECKS.md` with replay instructions, `ARTIFACTS.tsv`, and the assembly checker `verify_bundle.py`. |
-| `supplement/supplement_full_version.pdf` | The full version of the manuscript (151 pages). It is the submitted text followed by Appendix C, which reproduces the 37 archived component manuscripts S01–S37 unchanged. |
+| [`supplement/supplement_full_version.pdf`](supplement/supplement_full_version.pdf) | The full version of the manuscript (151 pages). It is the submitted text followed by Appendix C, which reproduces the 37 archived component manuscripts S01–S37 unchanged. |
 | `COMPONENTS.tsv` | One row per component label used in the manuscript: path inside the archive, size, SHA-256, the manuscripts S01–S37 reproduced in Appendix C of the full version, the file to read first, the replay command, and the scope used in the proof. |
 | `independent_checks/` | Programs written independently of the archive to test the theorem numerically and to re-run selected certificates, with their output. See `independent_checks/README.md`. |
 | `SHA256SUMS.txt` | Digests of every file in this repository. |

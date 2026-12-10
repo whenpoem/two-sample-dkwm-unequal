@@ -1,6 +1,6 @@
 # Reproducibility archive: the sharp two-sample DKW inequality for unequal sample sizes
 
-**[Read the 19-page concise proof (PDF)](proof_concise.pdf)**
+**[Concise version](proof_concise.pdf)**
 
 This repository accompanies the manuscript
 

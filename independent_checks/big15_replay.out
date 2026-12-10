@@ -1,0 +1,54 @@
+m>=2000, T>=30, lambda in [0,1/4]: 34 discrepancy bands up to 23/50
+m>=2000, T>=30, lambda in [1/4,2/5]: 34 discrepancy bands up to 23/50
+m>=2000, T>=30, lambda in [2/5,9/20]: 34 discrepancy bands up to 23/50
+m>=2000, T>=30, lambda in [9/20,1/2]: 34 discrepancy bands up to 23/50
+m>=3000, T>=16, lambda in [0,1/4]: 32 discrepancy bands up to 21/50
+m>=3000, T>=16, lambda in [1/4,2/5]: 32 discrepancy bands up to 21/50
+m>=3000, T>=16, lambda in [2/5,1/2]: 35 discrepancy bands up to 21/50
+m>=5000, T>=12, lambda in [0,1/4]: 29 discrepancy bands up to 9/25
+m>=5000, T>=12, lambda in [1/4,2/5]: 29 discrepancy bands up to 9/25
+m>=5000, T>=12, lambda in [2/5,1/2]: 30 discrepancy bands up to 9/25
+m>=5000, T>=10, lambda in [0,1/4]: 29 discrepancy bands up to 9/25
+m>=5000, T>=10, lambda in [1/4,2/5]: 29 discrepancy bands up to 9/25
+m>=5000, T>=5, lambda in [0,1/10]: 29 discrepancy bands up to 9/25
+m>=5000, T>=5, lambda in [1/10,3/20]: 29 discrepancy bands up to 9/25
+m>=5000, T>=5, lambda in [3/20,1/5]: 29 discrepancy bands up to 9/25
+m>=5000, T>=3, lambda in [0,1/20]: 29 discrepancy bands up to 9/25
+m>=5000, T>=3, lambda in [1/20,1/10]: 29 discrepancy bands up to 9/25
+PASS high-threshold joins
+balanced: m >= 12000, lambda in [0,1/10], T in [1,31/20], 11 bands
+balanced: m >= 12000, lambda in [1/10,1/5], T in [1,31/20], 11 bands
+balanced: m >= 12000, lambda in [1/5,3/10], T in [1,31/20], 11 bands
+balanced: m >= 12000, lambda in [3/10,2/5], T in [1,31/20], 11 bands
+balanced: m >= 12000, lambda in [2/5,9/20], T in [1,31/20], 11 bands
+balanced: m >= 12000, lambda in [9/20,1/2], T in [1,31/20], 11 bands
+bottom15k: m >= 15000, lambda in [0,1/10], T in [69/100,1], 5 bands
+bottom15k: m >= 15000, lambda in [1/10,1/5], T in [69/100,1], 5 bands
+bottom15k: m >= 15000, lambda in [1/5,3/10], T in [69/100,1], 5 bands
+bottom15k: m >= 15000, lambda in [3/10,2/5], T in [69/100,1], 5 bands
+bottom15k: m >= 15000, lambda in [2/5,9/20], T in [69/100,1], 5 bands
+bottom15k: m >= 15000, lambda in [9/20,1/2], T in [69/100,1], 5 bands
+moderate: m >= 5000, lambda in [0,1/10], T in [1,31/20], 10 bands
+moderate: m >= 5000, lambda in [1/10,1/5], T in [1,31/20], 10 bands
+moderate: m >= 5000, lambda in [1/5,3/10], T in [1,31/20], 10 bands
+moderate: m >= 5000, lambda in [3/10,7/20], T in [1,31/20], 10 bands
+moderate: m >= 5000, lambda in [7/20,2/5], T in [1,31/20], 10 bands
+wedge: m >= 5000, lambda in [0,1/20], T in [69/100,3], 24 bands
+wedge: m >= 5000, lambda in [1/20,1/10], T in [69/100,3], 24 bands
+PASS balanced: m >= 12000, 0 < lambda <= 1/2, T in [1,31/20]
+PASS bottom15k: m >= 15000, 0 < lambda <= 1/2, T in [69/100,1]
+PASS moderate: m >= 5000, 0 < lambda <= 2/5, T in [1,31/20]
+PASS wedge: m >= 5000, 0 < lambda <= 1/10, T in [69/100,3]
+PASS low-threshold joins
+m >= 15000, lambda in [1/10,1/5], T in [31/20,12], 32 bands
+m >= 15000, lambda in [1/5,3/10], T in [31/20,12], 32 bands
+m >= 15000, lambda in [3/10,2/5], T in [31/20,12], 32 bands
+m >= 15000, lambda in [2/5,9/20], T in [31/20,12], 32 bands
+m >= 15000, lambda in [9/20,1/2], T in [31/20,12], 33 bands
+PASS nested windows
+PASS all middle thresholds
+beta cases, positive lower factors: (105, 105)
+first-hit thresholds, enumerated words, joint endpoint atoms: (137, 116268, 426)
+balanced saddle comparisons with rational logarithm enclosures: 50
+PASS independent checks
+exit 0

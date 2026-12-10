@@ -1,0 +1,6 @@
+cases 4000 max lhs/rhs  rule-u: 1.0  rule-v: 1.0  infinite slab: 1.0
+  nontrivial cases (n>r, right side<1): 2806  max ratio rule-u: 0.996472  rule-v: 0.981774  infinite slab: 0.821655
+cases 4000 max lhs/rhs  rule-u: 1.0  rule-v: 1.0  infinite slab: 1.0
+  nontrivial cases (n>r, right side<1): 2774  max ratio rule-u: 0.994984  rule-v: 0.962709  infinite slab: 0.803704
+cases 4000 max lhs/rhs  rule-u: 1.0  rule-v: 1.0  infinite slab: 1.0
+  nontrivial cases (n>r, right side<1): 2796  max ratio rule-u: 0.999921  rule-v: 0.98334  infinite slab: 0.870468

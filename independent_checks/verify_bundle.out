@@ -1,0 +1,4 @@
+PASS 23 top-level original/alternate packages; 40 distinct archived ZIP byte identities and 29 nested ZIP entries.
+PASS exact seven-region partition on every atom induced by the cutpoints; counts by assigned region: 4263 756 504 420 15 180 15
+PASS exact exceptional signs and finite-to-infinite ratio/threshold joins. This does not rerun the arithmetic lemmas.
+exit 0
